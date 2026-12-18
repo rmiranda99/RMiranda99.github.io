@@ -63,8 +63,12 @@ Martins · Prof. Ricardo Miranda Martins</title>
     @import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
 
     :root {
-      --font-serif: 'Lora', Georgia, Cambria, 'Times New Roman', Times, serif;
-      --font-sans: 'Open Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      
+      /*--font-serif: 'Lora', Georgia, Cambria, 'Times New Roman', Times, serif;
+      --font-sans: 'Open Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;*/
+      
+      --font-serif: Times;
+      --font-sans: Times;
       --font-mono: SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
 
 
@@ -95,13 +99,13 @@ Martins · Prof. Ricardo Miranda Martins</title>
     body {
       max-width: var(--content-width);
       margin: 0 auto;
-      padding: 2rem 1.5rem 3rem;
+    //  padding: 2rem 1.5rem 3rem;
       color: var(--body-color);
       background: var(--body-bg);
       font-family:var(--font-serif);
       font-size: 1rem;
       font-weight: 400;
-      line-height: 1.58;
+      line-height: 1.3;
       overflow-wrap: break-word;
       text-rendering: optimizeLegibility;
       -webkit-font-smoothing: antialiased;
@@ -148,7 +152,8 @@ Martins · Prof. Ricardo Miranda Martins</title>
 
     /* Cabeçalho do site */
     .site-header {
-      margin-bottom: 2.25rem;
+        margin-top: 0.5rem;
+      margin-bottom: 1rem;
       padding-bottom: 1rem;
       border-bottom: 1px solid var(--border-color);
       font-family: var(--font-sans);
@@ -157,13 +162,13 @@ Martins · Prof. Ricardo Miranda Martins</title>
     .site-name {
       margin: 0;
       font-size: 1.7rem;
-      font-weight: 500;
+      //font-weight: 500;
       line-height: 1.2;
     }
 
     .site-name a {
       color: var(--body-color);
-      text-decoration: none;
+      //text-decoration: none;
     }
 
     .site-name a:hover {
@@ -191,8 +196,8 @@ Martins · Prof. Ricardo Miranda Martins</title>
 
     /* Tipografia */
     h1, h2, h3, h4, h5, h6 {
-      margin-top: 1.65em;
-      margin-bottom: 0.55em;
+      margin-top: 1em;
+      margin-bottom: 0.5em;
       color: inherit;
       font-family: var(--font-sans);
       font-weight: 600;
@@ -206,12 +211,12 @@ Martins · Prof. Ricardo Miranda Martins</title>
     }
 
     h1 {
-      font-size: 1.85rem;
+      font-size: 1.65rem;
     }
 
     h2 {
       padding-bottom: 0.22rem;
-      border-bottom: 1px solid var(--border-color);
+    /*  border-bottom: 1px solid var(--border-color);*/
       font-size: 1.4rem;
       font-weight: 500;
     }
@@ -309,7 +314,7 @@ Martins · Prof. Ricardo Miranda Martins</title>
     hr {
       clear: both;
       height: 1px;
-      margin: 1.5rem 0;
+      margin: 1rem 0;
       border: 0;
       background: var(--border-color);
     }
@@ -569,9 +574,9 @@ Martins · Prof. Ricardo Miranda Martins</title>
 <body>
 
 <header class="site-header">
-  <div class="site-name">
+  <h1 class="site-name">
     <a href="https://www.ime.unicamp.br/~rmiranda/">Prof. Ricardo Miranda Martins</a>
-  </div>
+  </h1>
   <p class="site-affiliation">
     Associate Professor @
     <a href="https://www.ime.unicamp.br/">IMECC</a> /
@@ -580,8 +585,7 @@ Martins · Prof. Ricardo Miranda Martins</title>
 </header>
 
 <main>
-<p><img src="foto2.png" class="profile-pic" alt="Ricardo Miranda Martins"></p>
-<p>Hello, welcome to my website!</p>
+<p>Hello, welcome to my (backup) website!</p>
 <p>I am an Associate Professor of Mathematics at the <a
 href="https://www.ime.unicamp.br/">Institute of Mathematics, Statistics
 and Scientific Computing (IMECC)</a> of the <a
@@ -598,28 +602,22 @@ on homogeneous manifolds.</p>
 <hr />
 <h2 id="research-academic-profile">Research &amp; Academic Profile</h2>
 <ul>
-<li><a href="https://openalex.org/authors/A5052416235">OpenAlex</a> · <a
-href="https://orcid.org/0000-0002-2635-2720">ORCID</a> · <a
+<li><a href="https://openalex.org/authors/A5052416235">OpenAlex</a>, <a
+href="https://orcid.org/0000-0002-2635-2720">ORCID</a>, <a
 href="https://mathscinet.ams.org/mathscinet/author?authorId=878452">MathSciNet</a></li>
 <li><a href="http://lattes.cnpq.br/7260833760482439">Currículo
 Lattes</a></li>
-<li><a href="cvrmm.pdf">Curriculum Vitae (PDF)</a></li>
+<li><a href="cvrmm.pdf">Curriculum Vitae (PDF)</a> (a bit outdated)</li>
 </ul>
 <hr />
-<h2 id="looking-for-my-main-website">Looking for my main website?</h2>
+<h2 id="this-is-not-my-main-website">This is not my main website!</h2>
 <p>My official webpage is available at <a
 href="https://www.ime.unicamp.br/~rmiranda/">www.ime.unicamp.br/~rmiranda/</a>.</p>
-<p>If the website is temporarily unavailable, you can find my academic
+<p>If it is temporarily unavailable, you can find my academic
 information through the links above. If you’re looking for course
 materials, please check Moodle.</p>
 <p>Otherwise, take a break, grab a coffee, and try again later.
 Sometimes even university servers need a little rest. ☕</p>
-<hr />
-<div class="site-disclaimer">
-<p>This page is not an official publication of the University of
-Campinas (Unicamp). Its content has not been reviewed and/or edited by
-the institution. The author is solely responsible for its content.</p>
-</div>
 </main>
 
 </body>
